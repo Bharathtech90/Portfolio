@@ -27,9 +27,9 @@ A beginner-friendly, responsive personal portfolio built using HTML, CSS and Jav
 ## Personalise before publishing
 Search the files for these placeholders and replace them:
 - `Bharath` - your display name if you prefer another format
-- `your.email@example.com` - your real email address
-- `https://github.com/` - your GitHub profile URL
-- `https://www.linkedin.com/` - your LinkedIn profile URL
+- `bharathbtech90@gmail.com` - your real email address
+- `https://github.com/Bharathtech90/Portfolio` - your GitHub profile URL
+- (https://www.linkedin.com/in/bharath-techie)` - your LinkedIn profile URL
 - Project repository links - replace with the actual repositories after creating them
 - Course/certification names - verify the wording against your certificates
 
