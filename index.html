@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bharath's personal developer portfolio showcasing skills, projects and contact details." />
+  <title>Bharath | Aspiring Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">B<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Learning</a></li>
+        <li><a class="nav-contact" href="#contact">Contact me <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO IT OPPORTUNITIES</p>
+        <p class="intro-line">Hello, I'm</p>
+        <h1>Bharath<span class="accent">.</span></h1>
+        <h2>Aspiring Software Engineer <span class="muted">|</span> Frontend Developer</h2>
+        <p class="hero-description">I’m building my career in software development by learning modern web technologies and creating practical projects. I enjoy turning ideas into useful, user-friendly applications.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-secondary" href="assets/resume.pdf" target="_blank" rel="noopener">View resume <span>↓</span></a>
+        </div>
+        <div class="social-links">
+          <!-- Replace the # values with your real profile URLs. -->
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="mailto:your.email@example.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-glow"></div>
+        <div class="photo-frame">
+          <!-- Add your photo at assets/profile.jpg. Recommended: square image, JPG or PNG. -->
+          <img src="assets/profile.jpg" alt="Portrait of Bharath" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+          <div class="photo-placeholder" aria-label="Profile photo placeholder">B<span>.</span></div>
+        </div>
+        <div class="floating-card"><span class="code-icon">&lt;/&gt;</span><span>Learning by building</span></div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+      </div>
+      <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>A little about <span class="accent">me</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead">A motivated career changer with a growing foundation in web development and software testing.</p>
+        <div class="about-details">
+          <p>I am transitioning into the IT industry and developing practical skills in frontend and full-stack development. I have completed Selenium Automation Testing training and am currently learning full-stack development.</p>
+          <p>My focus is to strengthen my programming fundamentals, build real-world projects and become a dependable software engineering professional.</p>
+          <div class="quick-facts">
+            <div><strong>01</strong><span>Curious learner</span></div>
+            <div><strong>02</strong><span>Project focused</span></div>
+            <div><strong>03</strong><span>Growth mindset</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 / TOOLKIT</p>
+          <h2>Skills I'm <span class="accent">developing</span></h2>
+          <p class="section-subtitle">Technologies and tools I am learning and practising. Update this list as your confidence grows.</p>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card"><span class="skill-number">01</span><div class="skill-symbol">⌘</div><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript</p></article>
+          <article class="skill-card"><span class="skill-number">02</span><div class="skill-symbol">{} </div><h3>Programming</h3><p>Java · Python fundamentals</p></article>
+          <article class="skill-card"><span class="skill-number">03</span><div class="skill-symbol">◈</div><h3>Testing</h3><p>Selenium · Manual Testing · TestNG</p></article>
+          <article class="skill-card"><span class="skill-number">04</span><div class="skill-symbol">⌁</div><h3>Tools</h3><p>Git · GitHub · VS Code · Maven</p></article>
+        </div>
+        <p class="small-note">Tip: Only list a technology as a skill if you can explain the basics and demonstrate something you have built with it.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Projects & <span class="accent">practice</span></h2>
+        <p class="section-subtitle">These are starter project cards. Replace the descriptions and links when each project is complete.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-art art-portfolio"><span>01</span><div class="mini-window"><i></i><i></i><i></i><b>MY PORTFOLIO</b><small>Design · Build · Deploy</small></div></div>
+          <div class="project-info"><p class="project-type">WEB DEVELOPMENT</p><h3>Personal Portfolio Website</h3><p>A responsive website to introduce myself and present my skills, learning journey and projects.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/" target="_blank" rel="noopener">Add GitHub repository ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-shop"><span>02</span><div class="shop-shapes"><b>SHOP</b><i></i><i></i><i></i></div></div>
+          <div class="project-info"><p class="project-type">FRONTEND PRACTICE</p><h3>E-commerce Product Listing</h3><p>A practice storefront with product cards, search, category filters and sorting.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/" target="_blank" rel="noopener">Add GitHub repository ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-task"><span>03</span><div class="task-board"><b>MY TASKS</b><p>✓ Learn JavaScript</p><p>✓ Build a project</p><p>○ Publish portfolio</p></div></div>
+          <div class="project-info"><p class="project-type">JAVASCRIPT PRACTICE</p><h3>Task Management App</h3><p>A small task tracker to practise adding, editing, deleting and saving tasks in the browser.</p><div class="tag-list"><span>JavaScript</span><span>DOM</span><span>Local Storage</span></div><a class="project-link" href="https://github.com/" target="_blank" rel="noopener">Add GitHub repository ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">04 / LEARNING JOURNEY</p>
+          <h2>Learning & <span class="accent">certifications</span></h2>
+        </div>
+        <div class="learning-list">
+          <div class="learning-item"><span class="learning-icon">✓</span><div><h3>Selenium Automation Testing</h3><p>GrowSkill IT, Bengaluru · Training completed</p></div><span class="learning-status">COMPLETED</span></div>
+          <div class="learning-item"><span class="learning-icon">↗</span><div><h3>Full Stack Development</h3><p>Udemy · Online course in progress</p></div><span class="learning-status learning-current">IN PROGRESS</span></div>
+          <div class="learning-item"><span class="learning-icon">+</span><div><h3>Next: Build and deploy projects</h3><p>Practising HTML, CSS, JavaScript, Git and GitHub.</p></div><span class="learning-status learning-current">ONGOING</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-panel">
+        <p class="eyebrow">05 / GET IN TOUCH</p>
+        <h2>Let's build something <span class="accent">great.</span></h2>
+        <p>I’m interested in entry-level opportunities, internships and projects where I can learn, contribute and grow.</p>
+        <a class="button button-primary" href="mailto:your.email@example.com">Send me an email ↗</a>
+        <div class="contact-meta"><span>Chengalpattu, Tamil Nadu, India</span><span>Open to opportunities</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="logo" href="#home">B<span>.</span></a><p>Designed and built by Bharath · <span id="year"></span></p><a href="#home">Back to top ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
